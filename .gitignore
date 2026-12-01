@@ -1,0 +1,24 @@
+node_modules/
+.next/
+out/
+build/
+.wrangler/
+.open-next/
+.vercel/
+*.tsbuildinfo
+next-env.d.ts
+.env
+.env.*
+!.env.example
+.DS_Store
+/freebuff-sites-build/
+/.open-next/
+/.wrangler/
+
+# Local pre-migration backups and one-time payloads
+backups/
+
+# Research/evidence artifacts and local dev scratch
+artifacts/
+.dev-logs/
+.dev.log

@@ -1,0 +1,30 @@
+{
+  "name": "rnr-technology-catalog",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "identifiers:research": "node scripts/research-identifiers.mjs",
+    "identifiers:research:apply": "node scripts/research-identifiers.mjs --apply"
+  },
+  "dependencies": {
+    "@standardagents/sip": "^1.0.1",
+    "next": "^16.4.5",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@opennextjs/cloudflare": "1.20.12",
+    "@tailwindcss/postcss": "^4.1.11",
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "tailwindcss": "^4.1.11",
+    "typescript": "^5.8.3",
+    "wrangler": "4.148.0"
+  }
+}
